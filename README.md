@@ -15,7 +15,7 @@ The controller is a lightweight web server, hence the user interface is accessed
 The web page is shown below with a Flag Pole Antenna selected.  Antenna labels can be easily changed in the code.  Selecting one antenna will disable all others to prevent multiple antenna activation.  However, antennas can be indivdually deactivated so that all antennas can be disconnected.
 <br><br>
 
-![Antenna Selector UI](images/Antenna%20Selector.jpg)
+![Antenna Selector UI](docs/images/Antenna%20Selector.jpg)
 
 <br>
 
@@ -31,7 +31,7 @@ The web page is shown below with a Flag Pole Antenna selected.  Antenna labels c
 - Qty 1 - 4:1 switch kit shown - available on eBay. Links to eBay items change too quickly for me to provide one. I can't vouch for every kit sold on eBay, but I've had no problems with the kit matching th picture shown below.  
 <br><br>
 
-![Switch Kit](images/Switch%20Kit.jpg)
+![Switch Kit](docs/images/Switch%20Kit.jpg)
 
 
 <br>
@@ -49,10 +49,10 @@ The web page is shown below with a Flag Pole Antenna selected.  Antenna labels c
 - Qty 1 - 12VDC 3A power supply
 - Connectors needed for 12v power
 - Connectors for interconnection of controller and switch assemblies
-- 3D printing files for enclosure in 3D_Printed_Enclosure directory
+- 3D printing files for enclosure in the mechanical directory
 <br><br>
 
-![Controller in Enclosure](images/Controller%20in%20enclosure.jpg)
+![Controller in Enclosure](docs/images/Controller%20in%20enclosure.jpg)
 
 <br>
 
@@ -67,7 +67,7 @@ Note pull down resistor assembly at upper right.  All resistors are 10K ohm.
 
 <br>
 
-![Completed Project](images/Finished%20Project.jpg)
+![Completed Project](docs/images/Finished%20Project.jpg)
 
 <br>
 
